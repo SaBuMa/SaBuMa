@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Santiago Burgos 👋</h1>
-<h3 align="center">Data Engineer · Electronics Engineer · Bogotá, Colombia</h3>
+<h3 align="center">Data Engineer · Electronics Engineer (FPGA & Digital Design) · Bogotá, Colombia</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/santiagoburgosm"><img src="https://img.shields.io/badge/LinkedIn-santiagoburgosm-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -7,12 +7,12 @@
   <img src="https://img.shields.io/badge/Español-Native-1F3864" alt="Spanish native">
 </p>
 
-I build data pipelines that are **verified, not just run**: every project here reconciles its row counts, cross-checks its results with a second, independent method, and runs its tests in CI.
+I work on two sides of the stack: **data pipelines** and **digital hardware**. Whether it's a Spark job or an FPGA design, I care about the same thing: results that are **verified, not just run**. In data, every project here reconciles its row counts, cross-checks results with an independent method and runs its tests in CI. In hardware, my thesis design was validated on the FPGA itself with a logic analyzer.
 
 - 🔎 **Professional background:** nearly two years in production data work, including seven months querying **Amazon Redshift** and **Amazon Athena** over a high-volume IoT telemetry platform, investigating data discrepancies to root cause and documenting them for the team.
 - 🛠️ **Building now:** a cloud pipeline on **BigQuery + dbt** (Olist e-commerce data): Python ingestion with tests, dbt sources with freshness checks, and staging models.
 - 📚 **Completing:** the IBM Data Engineering Professional Certificate (SQL, ETL/ELT, warehousing, NoSQL, Spark, Airflow, Kafka).
-- ⚡ **Background:** Electronics Engineering (Pontificia Universidad Javeriana), with an honorable-mention thesis on hardware modules for a RISC-V processor debugger on an FPGA.
+- ⚡ **Hardware:** BEng in Electronics Engineering (Pontificia Universidad Javeriana), honorable-mention thesis on a RISC-V processor debugger on FPGA, plus continued study in FPGA design and VLSI CAD (details [below](#-hardware--digital-design)).
 
 ---
 
@@ -65,6 +65,33 @@ I build data pipelines that are **verified, not just run**: every project here r
 | [**waste-management-data-warehouse**](https://github.com/SaBuMa/waste-management-data-warehouse) | Star-schema warehouse loading 106,400 trips, with GROUPING SETS, ROLLUP, CUBE and a materialized view | PostgreSQL, dimensional modeling |
 
 More: [BI dashboards in Cognos & Looker Studio](https://github.com/SaBuMa/bi-dashboards-cognos-looker) · [coffee shop RDBMS design](https://github.com/SaBuMa/coffee-shop-rdbms-project) · [Chicago data SQL analysis](https://github.com/SaBuMa/chicago-data-sql-analysis) · [ETL with web scraping](https://github.com/SaBuMa/ETL-largest-banks-python) · [Bash backup script](https://github.com/SaBuMa/linux-backup-script)
+
+---
+
+## 🔌 Hardware & Digital Design
+
+![VHDL](https://img.shields.io/badge/VHDL-6E4C9F)
+![Verilog](https://img.shields.io/badge/Verilog-6E4C9F)
+![SystemVerilog](https://img.shields.io/badge/SystemVerilog-learning-9C7FD1)
+![Intel Quartus](https://img.shields.io/badge/Intel%20Quartus-0071C5?logo=intel&logoColor=white)
+![FPGA](https://img.shields.io/badge/FPGA-DE2--115%20%7C%20DE10--Lite-0071C5?logo=intel&logoColor=white)
+![RISC-V](https://img.shields.io/badge/RISC--V-RV32I-283272?logo=riscv&logoColor=white)
+
+**Thesis (honorable mention):** hardware modules of a **debugger for a RISC-V RV32I processor**, written in VHDL with Intel Quartus: a UART transport link to the host and a breakpoints block, implemented on a **DE2-115 FPGA** and validated with an **Agilent 16802A logic analyzer**.
+
+```
+Host PC ──UART──► [ debug transport ] ──► [ breakpoints block ] ──► RV32I core on DE2-115
+                                                          probed with a logic analyzer ◄──┘
+```
+
+**Other projects:** a VHDL-based processor · an FPGA design portfolio on the DE10-Lite · Pong on an FPGA with VGA output.
+
+**Continued study:**
+- FPGA Design for Embedded Systems Specialization · University of Colorado Boulder
+- VLSI CAD Part I: Logic and Part II: Layout · University of Illinois Urbana-Champaign
+- Verilog HDL (Basics & Advanced) · Intel
+
+**Up next:** a five-stage pipelined **RV32I core in SystemVerilog** with hazard detection, forwarding and a self-checking testbench, on the way to SystemVerilog verification and UVM.
 
 ---
 
